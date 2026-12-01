@@ -6,11 +6,12 @@ I am a research MA student in the [Department of Linguistics](https://linguistic
 
 You can find my CV [here](/CV_2026_Nov.pdf)
 
-**December 2026:**
+**Current Projects (December 2026):**
 
-- I'm doing fieldwork on [Gitksan](https://en.wikipedia.org/wiki/Gitxsan) Condition-A reconstruction and Relativization.
-- Working on negation and event anaphora in English and Mandarin.
-- Working on resumption in Mandarin relative clauses.  
+- Fieldwork on [Gitksan](https://en.wikipedia.org/wiki/Gitxsan_language): Condition A reconstruction and relativization
+- Negation and event anaphora in English and Mandarin
+- Resumption in Mandarin relative clauses
+- Finiteness and control in Mandarin (with [Nick Huang](https://z-n-huang.github.io/))
 
 ## Contact
 
