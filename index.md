@@ -6,7 +6,7 @@ I am a research MA student in the [Department of Linguistics](https://linguistic
 
 You can find my CV [here](/CV_2026_Nov.pdf)
 
-**November 2026:**
+**December 2026:**
 
 - I'm doing fieldwork on [Gitksan](https://en.wikipedia.org/wiki/Gitxsan) Condition-A reconstruction and Relativization.
 - Working on negation and event anaphora in English and Mandarin.
